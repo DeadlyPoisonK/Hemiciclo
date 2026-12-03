@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1f3a68" />
+    <meta name="description" content="Hemiciclo: quién votó qué en la Cámara de Diputadas y Diputados de Chile, su asistencia y su dieta. Datos públicos oficiales." />
+    <title>Hemiciclo · Quién votó qué en la Cámara</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="top">
+      <div class="top-in">
+        <a class="brand" href="#/" aria-label="Hemiciclo, inicio">
+          <svg class="brand-mark" viewBox="0 0 40 22" aria-hidden="true">
+            <g fill="currentColor">
+              <circle cx="4" cy="19" r="2.4"/><circle cx="7.2" cy="10.5" r="2.4"/><circle cx="13.5" cy="4.6" r="2.4"/><circle cx="20" cy="2.6" r="2.4"/><circle cx="26.5" cy="4.6" r="2.4"/><circle cx="32.8" cy="10.5" r="2.4"/><circle cx="36" cy="19" r="2.4"/>
+              <circle cx="12" cy="19" r="2.1" opacity=".55"/><circle cx="14.6" cy="12.6" r="2.1" opacity=".55"/><circle cx="20" cy="10.2" r="2.1" opacity=".55"/><circle cx="25.4" cy="12.6" r="2.1" opacity=".55"/><circle cx="28" cy="19" r="2.1" opacity=".55"/>
+            </g>
+          </svg>
+          <span>Hemiciclo</span>
+        </a>
+        <nav class="nav" aria-label="Secciones">
+          <a href="#/" data-nav="inicio">Inicio</a>
+          <a href="#/votaciones" data-nav="votaciones">Votaciones</a>
+          <a href="#/diputados" data-nav="diputados">Diputados</a>
+          <a href="#/sueldos" data-nav="sueldos">Sueldos</a>
+          <a href="#/datos" data-nav="datos"><span class="hide-sm">Los </span>datos</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido" tabindex="-1">
+      <div class="loading">Cargando datos de la Cámara…</div>
+    </main>
+    <footer class="foot">
+      <div class="foot-in">
+        <p><strong>Hemiciclo</strong> muestra información pública de la Cámara de Diputadas y Diputados de Chile, tomada de sus datos abiertos oficiales.</p>
+        <p class="muted" id="foot-meta"></p>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

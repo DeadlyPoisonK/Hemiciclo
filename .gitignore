@@ -1,0 +1,19 @@
+# dependencias y builds
+node_modules/
+app/dist/
+app/.cache/
+app/.data-log.txt
+app/_evidence_share/
+
+# artefactos de trabajo del agente (no son parte del proyecto)
+agent-session.jsonl
+usage.json
+build-activity.log
+inbox/
+checks/
+capture/
+attachments/
+reference/
+investigation.cany/
+craft.json
+feed.json
